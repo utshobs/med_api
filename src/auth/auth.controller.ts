@@ -11,7 +11,7 @@ import { RegisterDto } from './dto/register.dto';
 import { LoginDto } from './dto/login.dto';
 import { JwtAuthGuard } from './guards/jwt-auth.guard';
 import { Request as ExpressRequest } from 'express';
-import { JwtPayload } from '@food-delivery/types';
+import { JwtPayload } from '@medicint-app/types';
 
 @Controller('auth') // /api/auth
 export class AuthController {

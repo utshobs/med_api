@@ -8,7 +8,7 @@ import {
 import { desc, eq, inArray, SQL } from 'drizzle-orm';
 import { NeonHttpDatabase } from 'drizzle-orm/neon-http';
 import * as schema from '../db/schema';
-import { OrderStatus, UserRole } from '@food-delivery/types';
+import { OrderStatus, UserRole } from '@medicint-app/types';
 import { CreateOrderDto } from './dto/create-order.dto';
 import { OrdersGateway } from '../gateway/orders.gateway';
 import { DriverService } from '../driver/driver.service';

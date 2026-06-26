@@ -15,8 +15,8 @@ import { UpdateRestaurantDto } from './dto/update-restaurant.dto';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
 import { Roles } from '../auth/decorators/roles.decorator';
-import { JwtPayload } from '@food-delivery/types';
-import { UserRole } from '@food-delivery/types';
+import { JwtPayload } from '@medicint-app/types';
+import { UserRole } from '@medicint-app/types';
 import { Request as ExpressRequest } from 'express';
 
 type AuthRequest = ExpressRequest & { user: JwtPayload };

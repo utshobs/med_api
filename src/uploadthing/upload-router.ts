@@ -1,6 +1,6 @@
 import { createUploadthing, type FileRouter } from 'uploadthing/express';
 import { Request } from 'express';
-import { JwtPayload } from '@food-delivery/types';
+import { JwtPayload } from '@medicint-app/types';
 
 type AuthenticatedRequest = Request & { user?: JwtPayload };
 

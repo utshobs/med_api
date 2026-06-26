@@ -2,7 +2,7 @@ import { Inject, Injectable, NotFoundException } from '@nestjs/common';
 import { and, eq } from 'drizzle-orm';
 import { NeonHttpDatabase } from 'drizzle-orm/neon-http';
 import * as schema from '../db/schema';
-import { UserRole } from '@food-delivery/types';
+import { UserRole } from '@medicint-app/types';
 import { OrdersGateway } from '../gateway/orders.gateway';
 
 @Injectable()

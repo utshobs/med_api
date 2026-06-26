@@ -9,7 +9,7 @@ import { eq } from 'drizzle-orm';
 import { NeonHttpDatabase } from 'drizzle-orm/neon-http';
 import * as bcrypt from 'bcrypt';
 import * as schema from '../db/schema';
-import { JwtPayload } from '@food-delivery/types';
+import { JwtPayload } from '@medicint-app/types';
 import { RegisterDto } from './dto/register.dto';
 import { LoginDto } from './dto/login.dto';
 

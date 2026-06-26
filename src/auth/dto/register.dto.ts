@@ -1,5 +1,5 @@
 import { IsEmail, IsEnum, IsString, MinLength } from 'class-validator';
-import { UserRole } from '@food-delivery/types';
+import { UserRole } from '@medicint-app/types';
 
 export class RegisterDto {
   @IsString()
